@@ -25,9 +25,12 @@ SSD1306 128x96 OLED Display 0.91 Inches
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/82930349-b072-4493-9d89-2b02f2f02921" />
 
 ## The Switches (x12)
-Cherry MX Blue (non-RGB variant)
-<img width="1800" height="1800" alt="image" src="https://github.com/user-attachments/assets/b328b032-89d6-4878-b528-1a34b9aafbfc" />
+Gateron Milky Yellow switches
+<img width="1499" height="1522" alt="image" src="https://github.com/user-attachments/assets/20b38512-a44c-437e-8d2b-c5df15458ea4" />
 
-**I have not figured out what keycaps I'm gonna get but they're definitely going to be PBT**
+## The Keycaps (x12)
+DSA-style multidirectional White Keycaps
+<img width="970" height="728" alt="image" src="https://github.com/user-attachments/assets/89e3ded4-8dad-4cc6-a98a-628b8854caa6" />
+
 
 
